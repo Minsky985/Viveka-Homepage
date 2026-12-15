@@ -1,23 +1,33 @@
-# Viveka Invest 홈페이지
+# VIVEKA INVEST 홈페이지 v2
 
-## 구성
-- `index.html`: 단일 페이지 홈페이지
-- `style.css`: 반응형 디자인
+## 개편 방향
+첨부된 `Viveka_Investment_Proposal_v38.pptx`의 브랜드 언어와 투자전략을 기준으로 기존 홈페이지를 개편했습니다.
+
+- 브랜드 핵심: DISCERN · CONCENTRATE · COMPOUND
+- Viveka(विवेक)의 의미: 본질과 소음을 구분하는 분별의 지혜
+- 운영 철학: Enter at Dawn. Exit in the Applause.
+- 투자전략: Track 1(Trend Following) + Track 2(Bottom-Out)
+- 자산배분 제안: Track 1 42% / Track 2 28% / Cash 30%
+- 이익배분 제안: 회수 수익 50% 배분 / 50% 재투자
+- 성과보수 제안: 운용보수 0%, 트랙별 배분 금액의 20%
+
+## 파일 구성
+- `index.html`: 홈페이지 콘텐츠 및 구조
+- `style.css`: 디자인, 색상, 반응형 레이아웃
 - `script.js`: 모바일 메뉴 및 연도 표시
 - `assets/favicon.svg`: 파비콘
 
 ## Cloudflare Pages 배포
-1. GitHub에 이 폴더의 파일을 저장소 루트에 업로드합니다.
-2. Cloudflare Dashboard → Workers & Pages → Create application → Pages → Connect to Git
-3. 저장소를 선택합니다.
-4. Framework preset은 `None`, Build command는 비워두고 Build output directory는 `/`(프로젝트 루트)로 설정합니다.
-5. 배포 후 Pages 프로젝트의 Custom domains에서 `vivekainvest.com`과 `www.vivekainvest.com`을 추가합니다.
-6. Cloudflare가 안내하는 DNS 설정을 적용합니다.
+1. 압축을 해제하고 파일을 GitHub 저장소 루트에 업로드합니다.
+2. Cloudflare Dashboard → Workers & Pages → Pages 프로젝트로 이동합니다.
+3. GitHub 연동 프로젝트라면 변경사항을 push하면 자동 배포됩니다.
+4. 직접 업로드 방식이라면 Cloudflare Pages의 새 배포에서 이 폴더의 파일을 업로드합니다.
 
-## 배포 전 수정 권장
-- `index.html`의 Contact 이메일 `ceo@vivekainvest.com`은 실제 메일 계정 생성 후 운영 주소로 확정하세요.
-- 현재 로고는 텍스트 기반 임시 워드마크입니다. 기존 Viveka Invest 로고 파일이 있다면 `assets`에 넣고 헤더/푸터에 반영하세요.
-- 회사의 실제 법인명, 주소, 인허가·등록 정보 및 개인정보 처리방침은 사실관계 확인 후 추가하세요.
-- Insights 영역은 실제 리서치 콘텐츠가 준비되기 전까지 Coming Soon 상태로 두었습니다.
+## 배포 전 확인 사항
+- `index.html`의 `ceo@vivekainvest.com`이 실제 운영 이메일 주소인지 확인하세요.
+- 법인명, 사업장 주소, 대표자, 금융 관련 인허가·등록 정보 등은 확인된 사실만 추가하세요.
+- 개인정보 수집 기능이나 문의 폼은 포함되어 있지 않습니다.
+- 기존 로고 원본 파일은 제공되지 않아 텍스트 기반 V 심볼을 유지했습니다. 원본 로고가 있으면 교체할 수 있습니다.
 
-이 홈페이지는 정적 소개 페이지이며, 투자자문·일임 또는 금융상품 판매 기능을 제공하지 않습니다.
+## 중요
+본 홈페이지는 투자 제안서의 철학과 전략을 소개하는 정적 웹사이트입니다. 투자 성과 또는 원금 보전을 보장하지 않으며, 실제 운용과 수수료·배분 조건은 관련 법령 및 개별 계약에 따라 확정되어야 합니다. 게시 전 법률·규제 및 사실관계 검토를 권장합니다.
